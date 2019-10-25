@@ -4,8 +4,9 @@ Jump to
 <img src=https://github.com/dknife/Semins/blob/master/images/semin_presents1.jpg height=200>
 <img src=https://github.com/dknife/Semins/blob/master/images/semin_presents2.jpg height=200>
 
-I received Bachelor and Master degrees in Humanities from Pukyong University.
-I also received Master degree in Engineering and finished Doctoral course in the same field from Tongmyong University.
+As a humanist, I received Bachelor and Master degrees in Humanities from Pukyong University.
+As a computer scientist, I also received Master degree in Engineering from Tongmyong University,
+and finished Doctoral course in the same field.
 
 ## International Journal
 
