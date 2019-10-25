@@ -17,7 +17,6 @@ Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>
 
 ## International Conferences
 
-
 Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2015ICITCS_BCSCX.pdf">Bidirectional Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICITCS 2015, Kuala Lumpur, 2015.
 
@@ -30,4 +29,4 @@ Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>.
 ## Domestic Conference
 
 강세민, <strong>강영민</strong>, 조창식. 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_SKang_Agents.pdf">집단 행동 제어를 위한 가이드 에이전트 모델</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29. (우수논문상)
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_SKang_Agents.pdf">집단 행동 제어를 위한 가이드 에이전트 모델</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29. (Best Paper Award)
