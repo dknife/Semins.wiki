@@ -22,7 +22,7 @@ Jump to
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_SKang_BCSCX.pdf">An Improved Sequential Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICOCE 2014, Shenzhen, 2014.
 
 **Semin Kang**, Soo-Yol Ok, Young-Min Kang.
-<a href="https://github.com/dknife/publishedPapers/blob/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
 
 ## Domestic Conference
 
