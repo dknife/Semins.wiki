@@ -9,4 +9,4 @@ Anyway, I am quite sure I was the most-loved one in my family.
 
 <img src=https://github.com/dknife/Semins/blob/master/images/brother_sings.jpg height=300>
 
-When I was an elementary school boy, my brother entered a University, and he always played battle songs against the military regime. He was a terrible guitar player and he sang like a cow. So I decided to be a good artist. 
+When I was an elementary school boy, my eldest brother entered a University, and he always played battle songs against the military regime. He was a terrible guitar player and he sang like a cow. So I decided to be a good artist. 
