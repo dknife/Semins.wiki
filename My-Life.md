@@ -10,3 +10,5 @@ My parents wanted to have a girl, but I was born with something.... Sorry for th
 Anyway, I am quite sure I was the most-loved one in my family.
 
 <img src=https://github.com/dknife/Semins/blob/master/images/brother_sings.jpg height=300>
+
+When I was an elementary school boy, my brother entered a University, and he always played battle songs against military regime.
