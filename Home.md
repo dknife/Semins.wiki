@@ -4,7 +4,7 @@
 
 **KANG, Semin** (1979.6.21 - 2019.10.12). 
 
-**Artist, Humanist, Computer Scientist.**
+**Artist, Humanist, _et_ Computer Scientist.**
 
 As an artist, I was with [these people](https://en.wikipedia.org/wiki/Say_Sue_Me) and many others.
 
