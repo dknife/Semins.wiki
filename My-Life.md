@@ -8,3 +8,5 @@ I was born as the youngest one in a 3-boy family.
 My parents wanted to have a girl, but I was born with something.... Sorry for that, Mom and Dad! 
 
 Anyway, I am quite sure I was the most-loved one in my family.
+
+<img src=https://github.com/dknife/Semins/blob/master/images/brother_sings.jpg height=300>
