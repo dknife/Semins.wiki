@@ -3,4 +3,4 @@ Jump to
 
 <img src=https://github.com/dknife/Semins/blob/master/images/mylife_baby.jpg height=300>
 
-I was born as the youngest one among 3-boy family. My parents wanted to have a girl, but I was born with something.... Sorry for that, Mom and Dad! Anyway, I am quite sure I was the most-loved one in my family.
+I was born as the youngest one in a 3-boy family. My parents wanted to have a girl, but I was born with something.... Sorry for that, Mom and Dad! Anyway, I am quite sure I was the most-loved one in my family.
