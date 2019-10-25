@@ -1,7 +1,7 @@
 ## Welcome my friends
 
 Jump to 
-| [[My Life|Semins_My_Life]] |  [[My Art|Semins_My_Art]] | [[My Study|My Study]] | 
+| [[My Life|My Life]] |  [[My Art|My Art]] | [[My Study|My Study]] | 
 
 <img src=https://github.com/dknife/Semins/blob/master/images/semin.jpg height=400>
 
