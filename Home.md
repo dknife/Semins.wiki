@@ -8,6 +8,6 @@
 
 As an artist, I was with [these people](https://en.wikipedia.org/wiki/Say_Sue_Me) and many others.
 
-As a humanist, my major work is [this paper](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02272149&language=ko_KR){target="_blank"}.
+As a humanist, my major work is [this paper](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02272149&language=ko_KR).
 
 As a computer scientist, I wrote [this paper](https://www.researchgate.net/publication/303498963_GPU-based_parallel_genetic_approach_to_large-scale_travelling_salesman_problem).
