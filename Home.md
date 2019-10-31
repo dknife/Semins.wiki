@@ -1,14 +1,15 @@
-## Welcome my friends
+## 어서오세요! Welcome my friends
 
 Jump to 
-| [[My Life|My Life]] |  [[My Art|My Art]] | [[My Study|My Study]] | 
+| [[삶 My Life|My Life]] |  [[예술 My Art|My Art]] | [[공부 My Study|My Study]] | 
 
 <img src=https://github.com/dknife/Semins/blob/master/images/semin.jpg height=400>
 
-**KANG, Semin** (1979.6.21 - 2019.10.12). 
+**강세민(KANG, Semin)** 1979.6.21 - 2019.10.12. 
 
-**Artist, Humanist, _&_ Computer Scientist.**
+**예술가, 인문학자, 컴퓨터 과학자 / Artist, Humanist, _&_ Computer Scientist.**
 
+예술가로서 나는 주로 [이 사람들](https://en.wikipedia.org/wiki/Say_Sue_Me)과 일했습니다.
 As an artist, I was with [these people](https://en.wikipedia.org/wiki/Say_Sue_Me) and many others.
 
 As a humanist, my major work is [this paper](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02272149&language=ko_KR).
