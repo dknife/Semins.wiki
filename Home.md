@@ -15,7 +15,7 @@ As an artist, I was with [these people](https://en.wikipedia.org/wiki/Say_Sue_Me
 
 인문학자로서 한 일은 [이 논문](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02272149&language=ko_KR)이 있습니다.
 
-As a humanist, my major work is [this paper](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02272149&language=ko_KR).
+As a humanities researcher, my major work is [this paper](http://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02272149&language=ko_KR).
 
 그리고 컴퓨터 과학자로서 [이런 논문](https://www.researchgate.net/publication/303498963_GPU-based_parallel_genetic_approach_to_large-scale_travelling_salesman_problem)을 쓰기도 했습니다.
 
